@@ -1,0 +1,20 @@
+[project]
+name = "queue-backend"
+version = "0.1.0"
+description = "Queue Management — admin/management REST API"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "sqlalchemy>=2.0.36",
+    "pymssql>=2.3.1",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "bcrypt>=4.2.0",
+    "python-jose[cryptography]>=3.3.0",
+    "python-dotenv>=1.0.1",
+]
+
+[tool.uvicorn]
+host = "0.0.0.0"
+port = 8000
